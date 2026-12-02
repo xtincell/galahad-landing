@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="assets/embleme.svg">
 <style>
   :root{
     --encre:#0E0C12; --encre2:#14111B; --carte:#1A1622; --trait:#2B2537; --trait2:#3A3248;
@@ -174,6 +175,20 @@
     html{scroll-behavior:auto}
     *,*::before,*::after{animation:none!important;transition:none!important}
   }
+
+  .hero .wrap{max-width:1320px;grid-template-columns:minmax(0,.91fr) minmax(0,1.09fr);gap:clamp(32px,5vw,84px)}
+  .atelier{width:100%;height:auto;aspect-ratio:1.26;object-fit:cover;border-radius:3px 40px 3px 3px}
+  .exemple-direction{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,7vw,96px);align-items:center}
+  .gains{margin-top:clamp(70px,8vw,120px)}
+  .gains .picto{display:block;color:var(--laiton);margin:0 0 18px}
+  @media(max-width:800px){
+    .hero{padding:36px 0 52px}
+    .hero .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+    .promesse{display:contents}
+    .promesse .surtitre{grid-row:1}.promesse h1{grid-row:2}
+    .atelier{grid-row:3;margin-top:24px;aspect-ratio:1.8;border-radius:2px 26px 2px 2px}
+    .exemple-direction{grid-template-columns:minmax(0,1fr)}
+  }
 </style>
 </head>
 <body>
@@ -192,7 +207,7 @@
 
   <main id="contenu">
     <div class="hero"><div class="wrap">
-      <div>
+      <div class="promesse">
         <span class="surtitre"><span lang="en">Content Operations</span> · pour les dirigeants d’agence</span>
         <h1>Votre agence avance. <em>Même quand vous n’y êtes pas.</em></h1>
         <p class="chapo">Chaque demande est suivie jusqu’à la livraison, les retours clients deviennent des tâches, la production continue. Vous voyez l’essentiel sur un écran et sur votre téléphone, et vous ne tranchez que ce qui vous revient.</p>
@@ -203,6 +218,27 @@
         <p class="prix-court"><strong>À partir de 900&nbsp;K&nbsp;FCFA par mois</strong> · montant fixé au cadrage</p>
       </div>
 
+      <img class="atelier" src="assets/atelier-agence.webp" width="1280" height="853" fetchpriority="high" alt="Illustration de deux créatifs en agence qui choisissent ensemble une piste de packaging.">
+    </div></div>
+
+    <section class="constat alt" aria-labelledby="constat-titre"><div class="wrap">
+      <div>
+        <span class="surtitre">Le constat</span>
+        <h2 id="constat-titre">Aujourd’hui, tout passe par vous.</h2>
+      </div>
+      <ul class="douleurs">
+        <li>Un brief attend votre relecture avant de partir en production.</li>
+        <li>Les retours clients arrivent par WhatsApp, par e-mail, de vive voix, et quelqu’un doit les retranscrire.</li>
+        <li>Pour savoir ce qui sera livré cette semaine, il faut demander.</li>
+        <li>Une semaine d’absence, et les décisions s’empilent sur votre bureau.</li>
+      </ul>
+    </div></section>
+
+    <section id="resultats" aria-labelledby="resultats-titre"><div class="wrap">
+      <div class="exemple-direction"><div>
+      <span class="surtitre">Ce qui change</span>
+      <h2 id="resultats-titre">La production tourne. Vous gardez la main.</h2>
+      </div>
       <figure class="ecran" aria-labelledby="ecran-legende">
         <div class="ecran-cadre">
           <div class="ecran-tete"><span class="ecran-titre">L’essentiel</span><span class="ecran-date">Lundi, 8&nbsp;h</span></div>
@@ -235,31 +271,14 @@
         </div>
         <figcaption id="ecran-legende">Illustration de l’écran Direction et d’un message Telegram. Exemple fictif.</figcaption>
       </figure>
-    </div></div>
-
-    <section class="constat alt" aria-labelledby="constat-titre"><div class="wrap">
-      <div>
-        <span class="surtitre">Le constat</span>
-        <h2 id="constat-titre">Aujourd’hui, tout passe par vous.</h2>
       </div>
-      <ul class="douleurs">
-        <li>Un brief attend votre relecture avant de partir en production.</li>
-        <li>Les retours clients arrivent par WhatsApp, par e-mail, de vive voix, et quelqu’un doit les retranscrire.</li>
-        <li>Pour savoir ce qui sera livré cette semaine, il faut demander.</li>
-        <li>Une semaine d’absence, et les décisions s’empilent sur votre bureau.</li>
-      </ul>
-    </div></section>
-
-    <section id="resultats" aria-labelledby="resultats-titre"><div class="wrap">
-      <span class="surtitre">Ce qui change</span>
-      <h2 id="resultats-titre">La production tourne. Vous gardez la main.</h2>
       <ul class="gains">
-        <li><h3>Chaque demande a son suivi</h3><p>Une demande devient une tâche, avec un responsable, une échéance et un statut, de la commande à la livraison.</p></li>
-        <li><h3>Les retours clients ne se perdent plus</h3><p>Collez le retour tel qu’il est arrivé&nbsp;: il est découpé en tâches, rattachées au projet concerné. Rien n’est validé sans relecture par votre équipe&nbsp;; si la lecture automatique échoue, le texte est gardé tel quel, à trier.</p></li>
-        <li><h3>L’essentiel tient sur un écran</h3><p>L’écran Direction montre ce qui attend votre arbitrage, ce qui doit être livré dans les sept jours et ce qui l’a été la semaine passée.</p></li>
-        <li><h3>Vous ne tranchez que ce qui vous revient</h3><p>Quand une étape demande une décision, le travail s’arrête et vous présente ce qui a été constaté. Vous tranchez, il reprend sans refaire ce qui est déjà fait.</p></li>
-        <li><h3>Rien d’engageant sans votre accord</h3><p>Avant une action risquée ou payante, et avant de livrer, l’équipe vous demande un oui explicite, sur Telegram.</p></li>
-        <li><h3>Le serveur est surveillé</h3><p>Une ronde régulière vérifie l’espace disque, la mémoire et les journaux d’erreurs. Une anomalie, ou un contrôle qui n’a pas pu se faire, déclenche une alerte. Quand tout va bien, silence.</p></li>
+        <li><svg class="picto" width="32" height="32" aria-hidden="true"><use href="assets/icones.svg#list-checks"/></svg><h3>Chaque demande a son suivi</h3><p>Une demande devient une tâche, avec un responsable, une échéance et un statut, de la commande à la livraison.</p></li>
+        <li><svg class="picto" width="32" height="32" aria-hidden="true"><use href="assets/icones.svg#messages-square"/></svg><h3>Les retours clients ne se perdent plus</h3><p>Collez le retour tel qu’il est arrivé&nbsp;: il est découpé en tâches, rattachées au projet concerné. Rien n’est validé sans relecture par votre équipe&nbsp;; si la lecture automatique échoue, le texte est gardé tel quel, à trier.</p></li>
+        <li><svg class="picto" width="32" height="32" aria-hidden="true"><use href="assets/icones.svg#panels-top-left"/></svg><h3>L’essentiel tient sur un écran</h3><p>L’écran Direction montre ce qui attend votre arbitrage, ce qui doit être livré dans les sept jours et ce qui l’a été la semaine passée.</p></li>
+        <li><svg class="picto" width="32" height="32" aria-hidden="true"><use href="assets/icones.svg#signpost"/></svg><h3>Vous ne tranchez que ce qui vous revient</h3><p>Quand une étape demande une décision, le travail s’arrête et vous présente ce qui a été constaté. Vous tranchez, il reprend sans refaire ce qui est déjà fait.</p></li>
+        <li><svg class="picto" width="32" height="32" aria-hidden="true"><use href="assets/icones.svg#shield-check"/></svg><h3>Rien d’engageant sans votre accord</h3><p>Avant une action risquée ou payante, et avant de livrer, l’équipe vous demande un oui explicite, sur Telegram.</p></li>
+        <li><svg class="picto" width="32" height="32" aria-hidden="true"><use href="assets/icones.svg#activity"/></svg><h3>Le serveur est surveillé</h3><p>Une ronde régulière vérifie l’espace disque, la mémoire et les journaux d’erreurs. Une anomalie, ou un contrôle qui n’a pas pu se faire, déclenche une alerte. Quand tout va bien, silence.</p></li>
       </ul>
     </div></section>
 
